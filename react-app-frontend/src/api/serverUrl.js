@@ -1,0 +1,1 @@
+export default "https://5zk2afmaope.execute-api.eu-central-1.amazonaws.com/v1";
